@@ -1,0 +1,44 @@
+game:
+  points_to_win: 3
+  game_time_minutes: 15
+  team_size: 5
+  respawn_delay_seconds: 5
+  spawn_protection_seconds: 3
+
+teams:
+  azul:
+    name: "Azul"
+    color: "BLUE"
+    chat_color: "§9"
+  vermelho:
+    name: "Vermelho"
+    color: "RED"
+    chat_color: "§c"
+
+kits:
+  guerreiro:
+    name: "§fGuerreiro"
+    description: "§7Lutador corpo a corpo"
+    icon: "IRON_SWORD"
+    items:
+      - "IRON_SWORD 1"
+      - "IRON_AXE 1"
+      - "SHIELD 1"
+      - "IRON_HELMET 1"
+      - "IRON_CHESTPLATE 1"
+      - "IRON_LEGGINGS 1"
+      - "IRON_BOOTS 1"
+      - "MUSHROOM_STEW 1"
+  arqueiro:
+    name: "§fArqueiro"
+    description: "§7Atirador de longa distância"
+    icon: "BOW"
+    items:
+      - "BOW 1"
+      - "ARROW 16"
+      - "STONE_SWORD 1"
+      - "LEATHER_HELMET 1"
+      - "LEATHER_CHESTPLATE 1"
+      - "LEATHER_LEGGINGS 1"
+      - "LEATHER_BOOTS 1"
+      - "MUSHROOM_STEW 1"

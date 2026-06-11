@@ -1,0 +1,17 @@
+name: CTFPlugin
+version: 1.0.0
+main: br.ctf.CTFPlugin
+api-version: '1.21'
+prefix: "CTF"
+author: "OpenCode"
+
+commands:
+  ctf:
+    description: "Comandos do CTF - Roube a Bandeira"
+    usage: "/ctf <subcomando>"
+    aliases: [ctf]
+
+permissions:
+  ctf.admin:
+    description: "Permissão para comandos de admin do CTF"
+    default: op
